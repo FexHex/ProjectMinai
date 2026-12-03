@@ -1,0 +1,34 @@
+# Visual Studio
+.vs/
+Minai_Launcher/.vs/
+Minai_Launcher/Minai_Launcher/bin/
+Minai_Launcher/Minai_Launcher/obj/
+
+# Python
+__pycache__/
+**/__pycache__/
+*.pyc
+MinaiTracking_Agent/DIST_FOLDER/
+
+# Gradle/Mod build
+MinaiTracking_Mod-1.16.5/build/
+MinaiTracking_Mod-1.16.5/.gradle/
+MinaiTracking_Mod-1.16.5/run/
+MinaiTracking_Mod-1.16.5/run-data/
+
+# Release binaries
+Release/
+
+# Archives
+*.zip
+
+# YOLO weights (downloaded on first run)
+MinaiTracking_Agent/AgentModel/*.pt
+MinaiTracking_Agent/AgentModel/*.onnx
+
+# C# agent build output
+MinaiTracking_Agent/bin/
+MinaiTracking_Agent/obj/
+MinaiTracking_Agent.Tests/bin/
+MinaiTracking_Agent.Tests/obj/
+MinAI_Release/

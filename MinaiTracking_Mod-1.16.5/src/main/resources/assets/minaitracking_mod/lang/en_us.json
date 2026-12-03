@@ -1,0 +1,10 @@
+{
+  "hint.minai.walk_fwd": "March in place — forward",
+  "hint.minai.walk_back": "March, hands at chest — back",
+  "hint.minai.turn_left": "Left arm out — turn left",
+  "hint.minai.turn_right": "Right arm out — turn right",
+  "hint.minai.tpose": "T-pose — use / open",
+  "hint.minai.hands_up": "Both hands up — release focus",
+  "hint.minai.soldier": "Stand straight, arms at sides",
+  "hint.minai.soldier_hold": "Hold the pose — taking focus…"
+}

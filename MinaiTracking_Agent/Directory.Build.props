@@ -1,0 +1,8 @@
+<Project>
+  <!-- DirectML and CUDA builds restore different ONNX Runtime packages: keep their files apart. -->
+  <PropertyGroup>
+    <Accel Condition="'$(Accel)' == ''">DirectML</Accel>
+    <BaseIntermediateOutputPath>obj\$(Accel)\</BaseIntermediateOutputPath>
+    <BaseOutputPath>bin\$(Accel)\</BaseOutputPath>
+  </PropertyGroup>
+</Project>

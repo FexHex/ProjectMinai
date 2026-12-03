@@ -1,0 +1,25 @@
+modLoader="javafml"
+loaderVersion="[36,)"
+license="All rights reserved"
+
+[[mods]]
+modId="minaitracking_mod" # Пишем вручную маленькими буквами
+version="1.0.0"
+displayName="Webcam Mod"
+authors="Me"
+description='''Mod for showing webcam on full screen'''
+
+[[dependencies.examplemod]]
+modId="forge"
+mandatory=true
+versionRange="[36,)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.examplemod]]
+modId="minecraft"
+mandatory=true
+versionRange="[1.16.5,1.17)"
+ordering="NONE"
+side="BOTH"
+
